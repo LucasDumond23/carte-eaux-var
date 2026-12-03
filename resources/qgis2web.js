@@ -4,9 +4,8 @@ var map = new ol.Map({
     renderer: 'canvas',
     layers: layersList,
    view: new ol.View({
-    center: [ ... ],
     zoom: 9,
-    minZoom: 8
+    minZoom: 15
 })
         
     })
