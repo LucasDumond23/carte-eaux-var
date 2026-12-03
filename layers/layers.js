@@ -42,9 +42,9 @@ maxResolution:1120.17892613514,
  minResolution:56.009212349185454,
 
                 style: style_ADE_40_GPKG_LAMB93_FXXED20261015departement_2,
-                popuplayertitle: 'ADE_4-0_GPKG_LAMB93_FXX-ED2026-10-15 — departement',
+                popuplayertitle: '',
                 interactive: true,
-               title: 'ADE_4-0_GPKG_LAMB93_FXX-ED2026-10-15 — departement'
+               title: ''
             });
 var format_InstallationsClassees_France_3 = new ol.format.GeoJSON();
 var features_InstallationsClassees_France_3 = format_InstallationsClassees_France_3.readFeatures(json_InstallationsClassees_France_3, 
@@ -59,7 +59,7 @@ var lyr_InstallationsClassees_France_3 = new ol.layer.Vector({
                 style: style_InstallationsClassees_France_3,
                 popuplayertitle: 'InstallationsClassees_France',
                 interactive: true,
-                title: '<img src="styles/legend/InstallationsClassees_France_3.png" /> InstallationsClassees_France'
+                title: ''
             });
 var format_MasqueExtdiffrence_4 = new ol.format.GeoJSON();
 var features_MasqueExtdiffrence_4 = format_MasqueExtdiffrence_4.readFeatures(json_MasqueExtdiffrence_4, 
@@ -74,7 +74,7 @@ var lyr_MasqueExtdiffrence_4 = new ol.layer.Vector({
                 style: style_MasqueExtdiffrence_4,
                 popuplayertitle: 'MasqueExt — diffrence',
                 interactive: true,
-                title: '<img src="styles/legend/MasqueExtdiffrence_4.png" /> MasqueExt — diffrence'
+                title: ''
             });
 
 lyr_OSMStandard_0.setVisible(true);lyr_Stations_VarFinalstations_varfinal_1.setVisible(true);lyr_ADE_40_GPKG_LAMB93_FXXED20261015departement_2.setVisible(true);lyr_InstallationsClassees_France_3.setVisible(true);lyr_MasqueExtdiffrence_4.setVisible(true);
