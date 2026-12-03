@@ -44,7 +44,7 @@ maxResolution:1120.17892613514,
                 style: style_ADE_40_GPKG_LAMB93_FXXED20261015departement_2,
                 popuplayertitle: 'ADE_4-0_GPKG_LAMB93_FXX-ED2026-10-15 — departement',
                 interactive: true,
-                title: '<img src="styles/legend/ADE_40_GPKG_LAMB93_FXXED20261015departement_2.png" /> ADE_4-0_GPKG_LAMB93_FXX-ED2026-10-15 — departement'
+               title: 'ADE_4-0_GPKG_LAMB93_FXX-ED2026-10-15 — departement'
             });
 var format_InstallationsClassees_France_3 = new ol.format.GeoJSON();
 var features_InstallationsClassees_France_3 = format_InstallationsClassees_France_3.readFeatures(json_InstallationsClassees_France_3, 
