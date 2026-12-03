@@ -6,7 +6,7 @@ var map = new ol.Map({
     view: new ol.View({
         constrainResolution: false,
         maxZoom: 28,
-        minZoom: 9,
+        minZoom: 25,
         
     })
 });
