@@ -1,4 +1,3 @@
-
 var map = new ol.Map({
     target: 'map',
     renderer: 'canvas',
@@ -6,13 +5,16 @@ var map = new ol.Map({
     view: new ol.View({
         constrainResolution: false,
         maxZoom: 28,
-        minZoom: 25,
-        
+        minZoom: 8
     })
 });
 
-//initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([587623.655510, 5317860.228835, 845161.958135, 5437149.142034], map.getSize());
+// Initial view
+map.getView().fit(
+    [587623.655510, 5317860.228835, 845161.958135, 5437149.142034],
+    map.getSize()
+);
+
 
 //change cursor
 function pointerOnFeature(evt) {
