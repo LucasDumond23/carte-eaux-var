@@ -1,12 +1,11 @@
-
 var map = new ol.Map({
     target: 'map',
     renderer: 'canvas',
     layers: layersList,
-   view: new ol.View({
-    zoom: 9,
-    minZoom: 15
-})
+    view: new ol.View({
+        constrainResolution: false,
+        maxZoom: 28,
+        minZoom: 8,
         
     })
 });
